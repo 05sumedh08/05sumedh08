@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Sumedh 👋
 
-<!--
-**05sumedh08/05sumedh08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm building toward becoming a full-stack AI developer specializing in the **Claude API**, **Model Context Protocol (MCP)**, and **AI agent development**.
 
-Here are some ideas to get you started:
+🎓 **Currently learning in public** — documenting the full journey from zero to shipping real AI tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm working on
+- 📚 IBM Full Stack Software Developer certificate (in progress)
+- 🤖 Anthropic's Claude developer courses
+- 🛠️ Building small projects as I learn — they'll show up here soon
+
+### Credentials so far
+- ✅ Claude 101 — Anthropic
+
+### Tech I'm learning
+`Python` · `JavaScript` · `React` · `Node.js` · `Claude API` · `MCP`
+
+### Let's connect
+📫 sumedhgurchal358@gmail.com
+
+---
+*This profile is a work in progress — and that's the point. Follow along.*
