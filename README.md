@@ -1,6 +1,6 @@
 # Hi, I'm Sumedh 👋
 
-I'm building toward becoming a full-stack AI developer specializing in the **Claude API**, **Model Context Protocol (MCP)**, and **AI agent development**.
+I'm a CS student at **BITS Pilani** building toward becoming a full-stack AI developer specializing in the **Claude API**, **Model Context Protocol (MCP)**, and **AI agent development**.
 
 🎓 **Currently learning in public** — documenting the full journey from zero to shipping real AI tools.
 
