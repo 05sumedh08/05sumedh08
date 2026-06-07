@@ -1,8 +1,8 @@
 # Hi, I'm Sumedh 👋
 
-I'm a CS student at **BITS Pilani** building toward becoming a full-stack AI developer specializing in the **Claude API**, **Model Context Protocol (MCP)**, and **AI agent development**.
+I build AI dev tools with the **Claude API**, **Model Context Protocol (MCP)**, and **AI agents** — in public.
 
-🎓 **Currently learning in public** — documenting the full journey from zero to shipping real AI tools.
+CS @ **BITS Pilani**. Currently completing the IBM Full Stack Software Developer certificate.
 
 ### What I'm working on
 - 📚 IBM Full Stack Software Developer certificate (in progress)
@@ -11,6 +11,7 @@ I'm a CS student at **BITS Pilani** building toward becoming a full-stack AI dev
 
 ### Credentials so far
 - ✅ Claude 101 — Anthropic
+- ✅ AI Fluency Framework & Foundations — Anthropic
 
 ### Tech I'm learning
 `Python` · `JavaScript` · `React` · `Node.js` · `Claude API` · `MCP`
@@ -19,4 +20,5 @@ I'm a CS student at **BITS Pilani** building toward becoming a full-stack AI dev
 📫 sumedhgurchal358@gmail.com
 
 ---
+
 *This profile is a work in progress — and that's the point. Follow along.*
